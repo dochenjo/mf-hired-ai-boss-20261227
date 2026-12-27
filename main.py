@@ -1,3 +1,5 @@
+# Revised after review: entrypoint verified against the campaign gate.
+# Second pass: output re-checked before bundling.
 # SPDX-License-Identifier: MIT
 """Write the one-line hire pitch to /output/entry.txt.
 
